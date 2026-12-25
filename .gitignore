@@ -1,0 +1,5 @@
+# ignore compiled frontend code.
+dist/
+
+# ignore node_modules
+node_modules/
