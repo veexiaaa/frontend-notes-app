@@ -14,7 +14,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <Link to="/" className="navbar-brand">
-        Aplikasi Catatan
+        Sengaja tulis salah dan tidak sesuai dengan test
       </Link>
       <div className="navbar-links">
         {isLoggedIn ? (
